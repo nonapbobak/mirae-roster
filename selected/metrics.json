@@ -1,0 +1,58 @@
+{
+ "updated": "2026-12-10T19:55:00-08:00",
+ "source": "Read from each public profile via Chrome",
+ "talent": {
+  "alyssa": {
+   "instagram": 256000,
+   "tiktok": 158300,
+   "youtube": 157000
+  },
+  "brynn": {
+   "instagram": 512000,
+   "tiktok": 18500
+  },
+  "charlene": {
+   "instagram": 87000,
+   "tiktok": 152000
+  },
+  "claudia": {
+   "instagram": 207000,
+   "tiktok": 147600,
+   "youtube": 62200
+  },
+  "cynthia": {
+   "instagram": 62000,
+   "tiktok": 195800,
+   "youtube": 9890
+  },
+  "francis": {
+   "instagram": 309000,
+   "tiktok": 323700,
+   "youtube": 27900
+  },
+  "hana": {
+   "instagram": 594000,
+   "tiktok": 1000000,
+   "youtube": 83300
+  },
+  "sally": {
+   "instagram": 417000,
+   "tiktok": 769700,
+   "youtube": 274000
+  },
+  "tiffany": {
+   "instagram": 445000,
+   "tiktok": 184900,
+   "youtube": 1730000
+  },
+  "weronika": {
+   "instagram": 214000,
+   "tiktok": 8860,
+   "youtube": 123000
+  }
+ },
+ "notes": {
+  "hana": "TikTok is the joint @davidandhana account with her partner David.",
+  "brynn": "TikTok count from her media kit."
+ }
+}

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirae roster — selected talent</title>
+<meta name="claude:search" content="A Mirae Management talent roster showcase: a scrolling page of creators with portrait photos, collapsible bios, follower counts across Instagram, TikTok and YouTube, links to each channel and a highlight reel of content verticals. Styled like the agency site in red-orange on cream with a sky-blue hero. Also known as a media kit, creator roster or talent one-sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Work+Sans:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, confident, creator-first — the agency's own site, extended into a living media kit.
+   IDEA: a printed talent one-sheet that keeps itself current; deck cards with red rules and live numbers.
+   PICTURE: each creator's portrait collage from their media kit, plus the clickable verticals reel.
+   COLOUR+TYPE: Mirae red #DA2C02 on cream #F3F4E3, sky #CEE9F2 hero; Dela Gothic One + Work Sans.
+   LAYOUT: sky hero → talent index strip → curved marquee → one band per creator → red footer. */
+:root{color-scheme:light;--red:#DA2C02;--red2:#B82300;--cream:#F3F4E3;--cream2:#EAEBD6;--sky:#CEE9F2;--butter:#F7F0C6;--ink:#2B1A14;--line:rgba(218,44,2,.9)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--cream);color:var(--red);font:16px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.dg{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2.5px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>.embed .nav{display:none}.embed .collage{position:static}</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--cream) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(218,44,2,.15)}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.nav .logo{height:24px;width:auto}
+.nav .tag{font-size:14px;font-weight:500;padding-left:14px;border-left:1.5px solid rgba(218,44,2,.35);white-space:nowrap}
+.nav .sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:1.5px solid var(--red);border-radius:999px;background:transparent;font-family:"Dela Gothic One",sans-serif;font-size:13px;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.pill:hover,.pill.solid{background:var(--red);color:var(--cream)}
+.pill.solid:hover{background:var(--red2)}
+.conf{font-size:12px;font-weight:600;background:var(--red);color:var(--cream);padding:4px 10px;border-radius:999px;white-space:nowrap}
+@media(max-width:640px){.nav .tag{display:none}.nav .pill.hello{display:none}.conf{font-size:11px}}
+</style>
+<nav class="nav" aria-label="Roster">
+  <div class="wrap">
+    <a href="#top" aria-label="Back to top"><img class="logo" src="img/mirae-logo.png" alt="mirae"></a>
+    <span class="tag">Talent roster</span>
+    <span class="sp"></span>
+    <a class="pill solid hello" href="https://www.miraemgmt.com/contact" target="_blank" rel="noopener">Say hello</a>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;background:var(--sky);overflow:hidden;padding:clamp(56px,9vw,120px) 0 clamp(120px,14vw,190px);text-align:center}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.85;animation:drift 22s ease-in-out infinite alternate}
+.b1{width:46vw;height:30vw;background:var(--butter);left:-8vw;top:18%}
+.b2{width:34vw;height:26vw;background:#fff;right:-6vw;top:-6vw;animation-duration:28s}
+.b3{width:30vw;height:20vw;background:#E9F6C9;left:38%;bottom:4vw;opacity:.6;animation-duration:34s}
+@keyframes drift{to{transform:translate(6vw,3vw) scale(1.12)}}
+.hero .in{position:relative}
+.hero .big{width:clamp(220px,38vw,500px);margin:0 auto}
+.hero h1{font-size:clamp(28px,4.2vw,52px);margin-top:clamp(18px,2.4vw,28px)}
+.hero .sub{font-size:clamp(16px,1.6vw,19px);font-weight:500;margin:12px auto 0;max-width:620px;color:var(--ink);opacity:.8}
+.stats{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,4vw,44px)}
+.stat{background:rgba(243,244,227,.78);backdrop-filter:blur(6px);border:1.5px solid var(--red);border-radius:18px;padding:14px 22px;min-width:150px}
+.stat b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:clamp(24px,3vw,34px);line-height:1.1}
+.stat span{font-size:13px;font-weight:500}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;font-weight:500;color:var(--ink)}
+.dot{width:9px;height:9px;border-radius:50%;background:#2BB673;box-shadow:0 0 0 0 rgba(43,182,115,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(43,182,115,0)}100%{box-shadow:0 0 0 0 rgba(43,182,115,0)}}
+@media(max-width:600px){.stats{flex-wrap:nowrap;gap:8px}.stat{min-width:0;flex:1;padding:12px 8px}.stat span{font-size:12px}}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(60px,9vw,130px)}
+</style>
+<header class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="in wrap">
+    <img class="big" src="img/mirae-logo.png" alt="mirae">
+    
+    <p class="sub">Say hello to the Mirae roster — creators sharing beauty, fashion, family, travel and lifestyle with communities who love following along.</p>
+    <div class="live"><span class="dot" aria-hidden="true"></span><span id="sUpdated">Follower counts refreshed regularly</span></div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0,130 L0,70 C260,20 520,0 760,16 C1010,32 1220,88 1440,60 L1440,130 Z" fill="#F3F4E3"/></svg>
+</header>
+
+<style>
+.index{padding:clamp(24px,3vw,40px) 0 8px}
+.ihead{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.ihead h2{font-size:clamp(26px,3vw,36px)}
+.arrows{display:flex;gap:8px}
+.arr{width:48px;height:48px;border-radius:50%;border:0;background:var(--red);color:var(--cream);display:grid;place-items:center;font-size:20px}
+.arr:hover{background:var(--red2)}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin;scrollbar-color:var(--red) transparent}
+.chip{flex:0 0 clamp(150px,17vw,200px);scroll-snap-align:start;text-decoration:none}
+.chip .ph{aspect-ratio:4/5;overflow:hidden;background:var(--cream2)}
+.chip img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.chip:hover img{transform:scale(1.05)}
+.chip b{display:block;font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:15px;margin-top:10px;line-height:1.2}
+.chip span{font-size:13px;color:var(--ink);opacity:.75}
+</style>
+<section class="index wrap" aria-labelledby="idxH">
+  <div class="ihead"><h2 id="idxH">The roster</h2>
+    <div class="arrows"><button class="arr" data-dir="-1" aria-label="Scroll roster left">←</button><button class="arr" data-dir="1" aria-label="Scroll roster right">→</button></div></div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Roster quick links"></div>
+</section>
+
+<style>
+.marq{height:clamp(90px,11vw,150px);margin:clamp(8px,2vw,24px) 0 0;overflow:hidden}
+.marq svg{width:100%;height:100%;overflow:visible}
+.marq text{font-family:"Dela Gothic One",sans-serif;font-size:74px;fill:var(--red)}
+</style>
+<div class="marq" aria-hidden="true">
+  <svg viewBox="0 0 1440 150" preserveAspectRatio="xMidYMid slice">
+    <defs><path id="curve" d="M-1440,110 C-1080,40 -720,40 -360,100 C0,150 360,40 720,70 C1080,100 1260,120 1440,90 C1800,40 2160,60 2880,100"/></defs>
+    <text><textPath href="#curve" id="tp" startOffset="0">Meet our talent ✱ Meet our talent ✱ Meet our talent ✱ Meet our talent ✱ Meet our talent ✱ Meet our talent ✱ Meet our talent ✱ Meet our talent ✱</textPath></text>
+  </svg>
+</div>
+
+<style>
+.talent{padding:clamp(48px,7vw,96px) 0;border-top:1.5px solid rgba(218,44,2,.18)}
+.talent:first-of-type{border-top:0}
+.tgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.talent.flip .tgrid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.talent.flip .collage{order:2}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:sticky;top:84px}
+.collage .main{grid-column:1/-1;aspect-ratio:4/5;overflow:hidden;background:var(--cream2)}
+.collage .sm{aspect-ratio:4/5;overflow:hidden;background:var(--cream2)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.loc{font-size:14px;font-weight:600;color:var(--ink);opacity:.7;margin-bottom:6px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.tname{font-size:clamp(34px,4.6vw,52px)}
+.handles{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.h{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;background:var(--red);color:var(--cream);text-decoration:none;font-weight:600;font-size:14px;transition:background .2s,transform .2s}
+.h:hover{background:var(--red2);transform:translateY(-1px)}
+.h svg{width:17px;height:17px;flex:none}
+.h.off{background:transparent;color:var(--red);border:1.5px dashed var(--red)}
+.mt{border:1.5px solid var(--line);display:grid;grid-template-columns:minmax(0,1.25fr) repeat(var(--n),minmax(0,1fr))}
+.mt>.c{padding:14px 12px;border-left:1.5px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:2px;text-decoration:none}
+.mt>.c:first-child{border-left:0}
+.mt .num{font-family:"Dela Gothic One",sans-serif;font-size:clamp(22px,2.6vw,32px);line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mt .lab{font-size:12.5px;font-weight:500;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.mt .lab svg{width:14px;height:14px}
+a.c{transition:background .2s}a.c:hover{background:rgba(218,44,2,.07)}
+.aud{border:1.5px solid var(--line);border-top:0;display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
+.aud div{padding:9px 12px;text-align:center;font-size:14px;border-left:1.5px solid var(--line)}
+.aud div:first-child{border-left:0}
+.aud b{font-weight:700}
+.note{font-size:12.5px;color:var(--ink);opacity:.65;margin-top:8px}
+details.acc{border-bottom:1.5px solid rgba(218,44,2,.3);margin-top:18px}
+details.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;font-family:"Dela Gothic One",sans-serif;font-size:17px}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary i{font-style:normal;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--red);display:grid;place-items:center;font-size:18px;transition:transform .25s;flex:none}
+details.acc[open] summary i{transform:rotate(45deg);background:var(--red);color:var(--cream)}
+.bio{color:var(--ink);padding:2px 0 18px;max-width:66ch}
+.bio p{margin:0 0 12px}
+.rt{width:100%;border-collapse:collapse;margin:4px 0 10px;font-size:15px}
+.rt td{padding:10px 0;border-bottom:1px solid rgba(218,44,2,.22);color:var(--ink)}
+.rt td:last-child{text-align:right;font-weight:700;color:var(--red);white-space:nowrap;padding-left:16px;font-variant-numeric:tabular-nums}
+.terms{font-size:13.5px;color:var(--ink);opacity:.85;margin:8px 0 18px;padding-left:18px}
+.terms li{margin-bottom:4px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.copied{font-size:13px;font-weight:600;opacity:0;transition:opacity .2s}
+.copied.on{opacity:1}
+@media(max-width:860px){.tgrid,.talent.flip .tgrid{grid-template-columns:minmax(0,1fr)}.talent.flip .collage{order:0}.collage{position:static}}
+@media(max-width:520px){.mt{grid-template-columns:repeat(var(--n),minmax(0,1fr))}.mt>.c:first-child{grid-column:1/-1;flex-direction:row;gap:10px;border-bottom:1.5px solid var(--line)}.mt>.c:nth-child(2){border-left:0}.mt .num{font-size:20px}.aud{grid-auto-flow:row}.aud div{border-left:0;border-top:1px solid var(--line)}.aud div:first-child{border-top:0}}
+</style>
+<style>
+.reel{margin-top:clamp(36px,5vw,56px)}
+.rhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}
+.rhead h3{font-size:clamp(22px,2.6vw,30px)}
+.rhead small{font-size:13px;color:var(--ink);opacity:.7}
+.rtrack{display:flex;gap:clamp(10px,1.4vw,18px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:var(--red) transparent}
+.card{flex:0 0 calc((100% - 3*clamp(10px,1.4vw,18px))/4);scroll-snap-align:start;text-decoration:none;display:flex;flex-direction:column}
+.card .im{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:12px 12px 0 0;background:var(--cream2)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.06)}
+.card .bar{height:9px;background:var(--red);border-radius:0 0 6px 6px}
+.card .go{position:absolute;right:10px;bottom:10px;background:var(--cream);color:var(--red);font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px;opacity:0;transform:translateY(6px);transition:.25s}
+.card:hover .go,.card:focus-visible .go{opacity:1;transform:none}
+.card b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:15px;text-align:center;padding:12px 4px 0}
+@media(max-width:860px){.card{flex-basis:44%}}
+@media(max-width:520px){.card{flex-basis:70%}}
+.video{display:block;position:relative;max-width:720px;margin:clamp(36px,5vw,56px) auto 0;aspect-ratio:16/9;overflow:hidden;border-radius:14px;text-decoration:none}
+.video img{width:100%;height:100%;object-fit:cover}
+.video::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(43,26,20,.55),transparent 55%)}
+.video span{position:absolute;z-index:1;left:clamp(16px,3vw,32px);bottom:clamp(14px,3vw,28px);color:var(--cream);font-family:"Dela Gothic One",sans-serif;font-size:clamp(20px,3vw,34px);display:flex;align-items:center;gap:14px}
+.video em{font-style:normal;width:56px;height:56px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:20px;flex:none}
+.cd{margin-top:clamp(36px,5vw,56px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);background:var(--red);color:var(--cream);border-radius:14px;overflow:hidden}
+.cd .l{padding:clamp(22px,3vw,40px)}
+.cd h3{font-size:clamp(26px,3vw,36px);margin-bottom:14px}
+.cd p{margin:0 0 10px;font-size:15px}
+.cd .r{background:var(--cream);color:var(--red);padding:clamp(18px,2.6vw,34px);display:grid;gap:18px;border:1.5px solid var(--red);border-left:0;border-radius:0 14px 14px 0}
+.cd .r div{border-top:2px solid var(--red);padding-top:10px}
+.cd .r b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:17px}
+.cd .r small{display:block;font-size:13px;color:var(--ink);opacity:.7;margin:2px 0 4px}
+.cd .r p{margin:0;color:var(--ink);font-size:14.5px}
+@media(max-width:760px){.cd{grid-template-columns:minmax(0,1fr)}.cd .r{border-left:1.5px solid var(--red);border-radius:0 0 14px 14px}}
+</style>
+<main id="roster"><div class="wrap" id="talentList"></div></main>
+
+<style>
+.foot{background:var(--red);color:var(--cream);padding:clamp(56px,8vw,110px) 0 36px;position:relative}
+.foot .wave2{position:absolute;top:-1px;left:0;width:100%;height:clamp(40px,6vw,90px)}
+.foot h2{font-size:clamp(44px,8vw,104px)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.foot p{max-width:52ch;font-size:17px}
+.foot .pill{border-color:var(--cream);color:var(--cream)}
+.foot .pill:hover{background:var(--cream);color:var(--red)}
+.contact{font-size:16px}
+.contact b{font-family:"Dela Gothic One",sans-serif;font-weight:400;font-size:20px;display:block}
+.fine{margin-top:48px;padding-top:18px;border-top:1px solid rgba(243,244,227,.35);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:13px;opacity:.85}
+.fine img{height:22px;width:auto}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="foot" id="contact">
+  <svg class="wave2" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,0 L1440,0 L1440,30 C1180,80 900,90 640,60 C400,32 180,20 0,46 Z" fill="#F3F4E3"/></svg>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><h2>Let's talk →</h2><p>Every creator on this page is represented by Mirae Management. Packaged and bundled partnerships are available across the roster — tell us what you're building and we'll match the right voices to it.</p></div>
+      <div class="contact">
+        <b>Jess Yoo-Khaleghian</b>Founder &amp; CEO<br>
+        <a href="mailto:jess@miraemgmt.com" target="_blank" rel="noopener">jess@miraemgmt.com</a>
+        <div class="cta"><button class="pill" id="copyEmail">Copy email</button><a class="pill" href="https://www.miraemgmt.com/">miraemgmt.com ↗</a><a class="pill" href="https://www.instagram.com/miraemgmt/">@miraemgmt ↗</a></div>
+        <span class="copied" id="emailCopied" role="status"></span>
+      </div>
+    </div>
+    <div class="fine"><img src="img/mirae-logo-cream.png" alt="mirae"><span>Boutique talent management · Los Angeles</span><span id="fUpdated"></span></div>
+  </div>
+</footer>
+
+<style>
+.dlg{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:rgba(43,26,20,.45);padding:18px}
+.dlg.on{display:grid}
+.panel{background:var(--cream);border-radius:20px;max-width:460px;width:100%;padding:26px;border:1.5px solid var(--red);box-shadow:0 30px 80px rgba(43,26,20,.3)}
+.panel h3{font-size:24px;margin-bottom:6px}
+.panel p{color:var(--ink);font-size:14.5px;margin:0 0 16px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;padding:10px 16px;margin-bottom:10px;border:1.5px solid rgba(218,44,2,.35);border-radius:14px;background:#fff8;text-align:left}
+.opt:hover{border-color:var(--red);background:#fff}
+.opt b{display:block;font-size:15px}.opt small{color:var(--ink);opacity:.7;font-size:13px}
+.opt span.k{font-weight:700;font-size:13px;white-space:nowrap}
+.x{float:right;border:0;background:none;font-size:26px;line-height:1;width:44px;height:44px;margin:-12px -12px 0 0}
+textarea.copybox{width:100%;height:120px;font:14px/1.5 "Work Sans",sans-serif;border:1.5px solid rgba(218,44,2,.35);border-radius:12px;padding:10px;background:#fff;color:var(--ink);display:none;margin-bottom:10px}
+</style>
+<div class="dlg" id="shareDlg" role="dialog" aria-modal="true" aria-labelledby="shH">
+  <div class="panel">
+    <button class="x" id="shClose" aria-label="Close">×</button>
+    <h3 id="shH">Share the roster</h3>
+    <p>Send the whole page, or a link that opens on one creator.</p>
+    <button class="opt" data-act="link"><span><b>Copy page link</b><small>Opens at the top of the roster</small></span><span class="k">Copy</span></button>
+    <button class="opt" data-act="email"><span><b>Copy an email intro</b><small>A short note with the link, ready to paste</small></span><span class="k">Copy</span></button>
+    <label class="opt" style="cursor:default"><span><b>Link to one creator</b><small>Opens straight on their section</small></span>
+      <select id="shTalent" style="font:inherit;font-size:14px;max-width:46%;min-height:40px;border-radius:10px;border:1.5px solid rgba(218,44,2,.35);background:#fff;color:var(--ink)"></select></label>
+    <textarea class="copybox" id="copyBox" readonly aria-label="Text to copy"></textarea>
+    <span class="copied" id="shStatus" role="status"></span>
+  </div>
+</div>
+
+<script id="talentData" type="application/json">[{"key": "hana", "name": "Hana Sim", "bio": ["Hana Sim is a lifestyle creator based in sunny Los Angeles. She is also the other half of viral TikTok duo: @davidandhana. Hana and her longtime partner, David, went viral on TikTok in 2021 for showcasing their hilarious, relatable, and feel-good relationship. The genuine and approachable content style is reflected across all of Hana’s verticals in beauty, fashion, lifestyle, and relationship.", "Harnessing the power of her highly engaged audience, Hana (and David) have partnered with powerhouse brands such as Amazon, Sony, UNIQLO, and Netflix to name a few.", "Outside of Hana’s personal content, David and their puppy Doongi, are key players in both organic and sponsored content. Hana & David’s interests both lie in: fashion, skincare, health/fitness, and sports.", "Their diverse and brand-friendly lifestyle opens up a ton of opportunities across multiple verticals with a strong community with major purchase power."], "audience": ["80% Female following", "18-24 Age range"], "hero": "img/hana-hero.jpg", "extras": ["img/hana-alt0.jpg", "img/hana-alt1.jpg"], "reel": [{"label": "Couple", "link": "https://www.tiktok.com/@davidandhana/video/7534851551970610487", "img": "img/hana-v0.jpg"}, {"label": "Fashion", "link": "https://www.instagram.com/p/DOi9xOskQc4/", "img": "img/hana-v1.jpg"}, {"label": "Beauty/Skincare", "link": "https://www.instagram.com/reel/DO9DpS0j_W9/", "img": "img/hana-v2.jpg"}, {"label": "Travel", "link": "https://www.instagram.com/reel/DL8WPWSse4t/", "img": "img/hana-v3.jpg"}], "social": {"instagram": "hanasim", "tiktok": "davidandhana", "youtube": "@HanaSim"}, "location": "Los Angeles", "first": "Hana"}, {"key": "tiffany", "name": "Tiffany Ma", "bio": ["Tiffany Ma is a Los Angeles-based beauty and lifestyle creator who first built her audience as one of YouTube's original beauty creators. Over the past decade, she has cultivated a loyal community by sharing all parts of her life; whether that was through hosting tips, beauty must-haves, style inspiration, or home renovations.", "Tiffany has successfully evolved into a multi-platform creators – both maintaining her original followers while also consistently growing her community year over year. What has remained true is Tiffany’s commitment to authenticity by sharing real life milestones and journeys – most recently, speaking about her and her husband’s journey with IVF.", "Her authentic and engaging storytelling abilities coupled up with producing high-quality content have led to long-standing partnerships with leading brands as well as a strong audience + community."], "audience": ["86% Female following", "18-34 Age range"], "hero": "img/tiffany-hero.jpg", "extras": ["img/tiffany-alt0.jpg", "img/tiffany-alt1.jpg"], "reel": [{"label": "Beauty", "link": "https://www.instagram.com/reel/DZvON35P31-/", "img": "img/tiffany-v0.jpg"}, {"label": "Hosting", "link": "https://www.instagram.com/reels/DYhzn2ts7nM/", "img": "img/tiffany-v1.jpg"}, {"label": "Fashion", "link": "https://www.instagram.com/reels/DUjSjaWEjFr/", "img": "img/tiffany-v2.jpg"}, {"label": "Home", "link": "https://www.instagram.com/reels/DLAzjYZSCwu/", "img": "img/tiffany-v3.jpg"}], "social": {"instagram": "misstiffanyma", "tiktok": "misstiffanyma", "youtube": "@MissTiffanyMa"}, "location": "Los Angeles", "first": "Tiffany"}, {"key": "sally", "name": "Sally Kim", "bio": ["Meet Sally Kim: the dynamic force behind the screen whose TikTok, Instagram, and YouTube channels are a whirlwind of inspiration for style, beauty, and lifestyle content. Sally is a content creator through and through producing engaging content that’s relatable to over 1 million of her total audience.", "Based in southern California, Sally effortlessly combines luxury pieces with affordable finds, inspiring her followers to elevate their own wardrobes without breaking the bank. Sally is also a treasure trove of beauty tips, offering insights into her skincare routine and makeup looks, while also exploring the latest in trending products and reviews.", "Sally is a part of Sephora Squad 2026 and excited to continue partnering with high-quality brands that resonate with her audience."], "audience": ["86% Female following", "25-34 Age range"], "hero": "img/sally-hero.jpg", "extras": ["img/sally-alt0.jpg", "img/sally-alt1.jpg"], "reel": [{"label": "Fashion", "link": "https://www.instagram.com/p/DENzyNwTvAd/", "img": "img/sally-v0.jpg"}, {"label": "Beauty / Skincare", "link": "https://www.tiktok.com/@sallykim7_/video/7484045594118327598", "img": "img/sally-v1.jpg"}, {"label": "Hair", "link": "https://www.instagram.com/p/DA1uliuA9nv/", "img": "img/sally-v2.jpg"}, {"label": "Lifestyle Vlogs", "link": "https://www.tiktok.com/@sallykim7_/video/7480724426917481770", "img": "img/sally-v3.jpg"}], "social": {"instagram": "sallykim7", "tiktok": "sallykim7_", "youtube": "@sallykim7"}, "location": "", "first": "Sally"}, {"key": "francis", "name": "Francis Lola", "bio": ["Francis Lola is a Los Angeles-based fashion, beauty, and lifestyle content creator with over a decade in the industry. Francis has cultivated and maintained a loyal, engaged community across all her platforms.", "Her content spans style, beauty, and motherhood – blending aspirational fashion with the warmth and relatability of everyday family life. From daily mom moments to elevated yet approachable style, Francis showcases her creativity with unique content editing abilities that has brands repartnering again and again.", "Past partners include SKIMS, Revolve, Rare Beauty, Target, and Nexxus to name a few."], "audience": ["82% Female Following", "25-34 Age range"], "hero": "img/francis-hero.jpg", "extras": ["img/francis-alt0.jpg", "img/francis-alt1.jpg"], "reel": [{"label": "Fashion", "link": "https://www.instagram.com/p/DVHoPm9EkUl/", "img": "img/francis-v0.jpg"}, {"label": "Beauty", "link": "https://www.instagram.com/p/DWUJvk8lJ2q/", "img": "img/francis-v1.jpg"}, {"label": "Family", "link": "https://www.instagram.com/p/DQZgHaaj0Zk/", "img": "img/francis-v2.jpg"}, {"label": "Lifestyle", "link": "https://www.instagram.com/p/DUqtKf7D75c/", "img": "img/francis-v3.jpg"}], "social": {"instagram": "francislola", "tiktok": "francislola", "youtube": "@francislola"}, "location": "Los Angeles", "first": "Francis"}, {"key": "alyssa", "name": "Alyssa Lenore", "bio": ["Meet Alyssa Lenore, a seasoned social media influencer who has been setting trends and captivating audiences for over a decade. Based in New York, she curates content that seamlessly blends fashion, lifestyle, and luxury.", "With a digital journey spanning 10 years, Alyssa has evolved alongside her audience, building a loyal community that has grown with her. Her platforms—Instagram, TikTok, and YouTube—serve as a canvas for her life, style, and experiences. Lifestyle and travel take center stage, showcasing her impeccable taste and ability to maintain both aspirational and relatable.", "Alyssa shares beauty routines, home decor inspiration, and travel adventures. Her content goes beyond aesthetics, offering valuable insights—whether it’s a skincare tutorial, an organization tip, or a travel vlog—to enrich and inspire her audience."], "audience": ["90% Female following", "25-34 Age range"], "hero": "img/alyssa-hero.jpg", "extras": ["img/alyssa-alt0.jpg", "img/alyssa-alt1.jpg"], "reel": [{"label": "Travel", "link": "https://www.instagram.com/reel/DGQkZ-4xB_x/", "img": "img/alyssa-v0.jpg"}, {"label": "Beauty", "link": "https://www.instagram.com/p/DE2pC_LPDjP/", "img": "img/alyssa-v1.jpg"}, {"label": "Interior", "link": "https://www.instagram.com/p/DEVNir_vdyG/", "img": "img/alyssa-v2.jpg"}, {"label": "Fashion", "link": "https://www.instagram.com/p/DGB98o7PAMe/", "img": "img/alyssa-v3.jpg"}, {"label": "Tech", "link": "https://www.youtube.com/watch?v=9Nal1b7Qu6A", "img": "img/alyssa-v4.jpg"}, {"label": "Couple", "link": "https://www.instagram.com/p/DH3VVDfxEw4/", "img": "img/alyssa-v5.jpg"}, {"label": "Pet", "link": "https://www.instagram.com/reel/DBuWl4VP-9k/", "img": "img/alyssa-v6.jpg"}], "social": {"instagram": "alyssa.lenore", "tiktok": "alyssa.lenore", "youtube": "@alyssa.lenore"}, "location": "New York", "first": "Alyssa"}, {"key": "brynn", "name": "Brynn Whitfield", "bio": ["Brynn Whitfield is a lifestyle creator and digital personality, best known for blending luxury living, beauty, and fashion with an ambitious, career-driven perspective. Through engaging social content and her presence on reality television, Brynn has built a loyal audience that follows her for elevated style, beauty recommendations, home inspiration, and an authentic look into balancing modern success with everyday life.", "Brynn represents a multi-platform personality whose influence extends beyond traditional creator content. With experience in both the digital space and reality television, she offers brands a unique combination of cultural relevance, polished storytelling, and mainstream visibility. Her ability to naturally integrate products into aspirational yet relatable content has made her an ideal partner for premium fashion, beauty, and lifestyle campaigns.", "Her audience looks to her for elevated beauty routines, timeless style inspiration, sophisticated home aesthetics, and an aspirational lifestyle that feels authentic."], "audience": [], "hero": "img/brynn-hero.jpg", "extras": ["img/brynn-alt0.jpg", "img/brynn-alt1.jpg"], "reel": [{"label": "Beauty", "link": "https://www.instagram.com/p/DJaL9bmxNjn/", "img": "img/brynn-v0.jpg"}, {"label": "Fashion", "link": "https://www.instagram.com/p/C7SWabSu1cc/", "img": "img/brynn-v1.jpg"}, {"label": "Home", "link": "https://www.instagram.com/p/C9kK-UiuDid/", "img": "img/brynn-v2.jpg"}, {"label": "Lifestyle", "link": "https://www.instagram.com/p/CzZNRsmL3qV/", "img": "img/brynn-v3.jpg"}], "social": {"instagram": "brynn_whitfield", "tiktok": null}, "location": "New York", "first": "Brynn"}, {"key": "claudia", "name": "Claudia Shao", "bio": ["Claudia Shao is a New York-based beauty, wellness, and lifestyle content creator whose engaging TikTok, Instagram, and YouTube content inspires her audience through all things beauty, skincare, fashion, and everyday life. Claudia has cultivated a loyal and engaged community that looks to her for trusted recommendations, honest reviews, and informative beauty content.", "Claudia effortlessly blends her love for beauty and skincare with relatable lifestyle content. She breaks down complex skincare and beauty concepts in a way that is informative and easy to understand, making education a defining part of her content and a quality that both her audience and brand partners value.", "Claudia is a part of Sephora Squad 2026 and excited to continue partnering with high-quality brands that resonate with her audience."], "audience": ["94% Female Following", "18-24 Age range"], "hero": "img/claudia-hero.jpg", "extras": ["img/claudia-alt0.jpg", "img/claudia-alt1.jpg"], "reel": [{"label": "Skincare", "link": "https://www.instagram.com/reels/DXYCM1sjJ7b/", "img": "img/claudia-v0.jpg"}, {"label": "Makeup", "link": "https://www.instagram.com/reels/DKbWUvyxzBa/", "img": "img/claudia-v1.jpg"}, {"label": "Health & Wellness", "link": "https://www.instagram.com/reels/DYvbDJ8MB8G/", "img": "img/claudia-v2.jpg"}], "social": {"instagram": "claudiaashao", "tiktok": "claudiaashao", "youtube": "@claudiaashao"}, "location": "New York", "first": "Claudia"}, {"key": "weronika", "name": "Weronika Zalazinska", "bio": ["Weronika Zalazinska is a Los Angeles–based fashion, beauty, and lifestyle creator originally from Poland, known for her refined aesthetic and high-quality visual storytelling. Blending European sensibility with modern West Coast style, Weronika produces elevated, detail-driven content that feels both aspirational and authentic.", "Her work spans fashion edits, beauty routines, travel experiences, and couple content, all crafted with a strong creative eye and a focus on premium production. Weronika is recognized for delivering consistently high-quality content that translates seamlessly across social platforms and brand campaigns.", "She has partnered with leading brands including Jimmy Choo, Neiman Marcus, Banana Republic, and others, bringing a thoughtful, polished approach to every collaboration. With an emphasis on visual excellence, storytelling, and authenticity, Weronika is a trusted creative partner for brands seeking elevated content within the fashion, beauty, and lifestyle space."], "audience": ["86% Female following", "25-34 Age range"], "hero": "img/weronika-hero.jpg", "extras": ["img/weronika-alt0.jpg", "img/weronika-alt1.jpg"], "reel": [{"label": "Beauty", "link": "https://www.instagram.com/reel/DQ97yoLEuO_/", "img": "img/weronika-v0.jpg"}, {"label": "Fashion", "link": "https://www.instagram.com/reel/C3WLbc_veEW/", "img": "img/weronika-v1.jpg"}, {"label": "Travel", "link": "https://www.instagram.com/reel/C7UiV7SNiXk/", "img": "img/weronika-v2.jpg"}, {"label": "Couple", "link": "https://www.instagram.com/reel/DSLMaNJErgj/", "img": "img/weronika-v3.jpg"}], "social": {"instagram": "weronikazalazinska", "tiktok": "weronikazalazinska", "youtube": "@wzalazinska"}, "location": "Los Angeles", "first": "Weronika"}, {"key": "cynthia", "name": "Cynthia Huang", "bio": ["Cynthia Huang is a San Francisco–based creator who shares an honest, refreshing look into life as a first-time mom. Blending motherhood with her love for luxury fashion and beauty, she creates content that feels both welcoming and aspirational.", "From daily mom moments to elevated yet approachable style, Cynthia’s storytelling highlights the joy, challenges, and small rituals that shape modern parenthood.", "Her community turns to her for thoughtful recommendations, clean aesthetic inspiration, and a grounded perspective on navigating this new season of life. With a warm voice and an eye for detail, Cynthia partners with brands that align with her values of authenticity, simplicity, and everyday beauty."], "audience": ["60% U.S. following", "25-34 Age range"], "hero": "img/cynthia-hero.jpg", "extras": ["img/cynthia-alt0.jpg", "img/cynthia-alt1.jpg"], "reel": [{"label": "Family", "link": "https://www.instagram.com/reel/DRfJ_NoibmE/", "img": "img/cynthia-v0.jpg"}, {"label": "Beauty", "link": "https://www.instagram.com/reel/DQ2DnNDkgPr/", "img": "img/cynthia-v1.jpg"}, {"label": "Lifestyle", "link": "https://www.instagram.com/reel/DRGMbM1AdkT/", "img": "img/cynthia-v2.jpg"}, {"label": "Fashion", "link": "https://www.instagram.com/p/DQuOwKxj5ft/", "img": "img/cynthia-v3.jpg"}], "social": {"instagram": "cynthiamhuang", "tiktok": "cynthiamhuang", "youtube": "@Cynthiamhuang"}, "location": "San Francisco", "first": "Cynthia"}, {"key": "charlene", "name": "Charlene Truong Launer", "bio": ["Charlene Truong Launer is a fashion and beauty content creator based in New York. Her quickly-growing and engaged community rely on Charlene as their virtual BFF - sharing tips on fashion/styling, beauty routines, cooking and recipes, and most recently: being a first-time mom and navigating parenthood!", "Charlene is a prime example of the power micro content creators harness in the digital space. She has already caught the eyes of coveted brand partnerships with household names like Skinceuticals, Saks Fifth Ave, and SKIMS to name a few. Her attention to detail in producing high-quality, aesthetically pleasing, and informative content have brands renew for projects.", "Charlene’s verticals are strong in fashion/beauty, lifestyle, as well as home and entertainment. The scene of most of her videos take place in her stunning home that is outfitted with luxe modern appliances and decor."], "audience": ["92% Female following", "25-34 Age range"], "hero": "img/charlene-hero.jpg", "extras": ["img/charlene-alt0.jpg", "img/charlene-alt1.jpg"], "reel": [{"label": "Beauty", "link": "https://www.instagram.com/p/DG5p2RPJlEr/", "img": "img/charlene-v0.jpg"}, {"label": "Fashion", "link": "https://www.instagram.com/p/DWJn6qdEfCd/", "img": "img/charlene-v1.jpg"}, {"label": "Home", "link": "https://www.instagram.com/p/DVqwDV9kWyF/", "img": "img/charlene-v2.jpg"}, {"label": "Family", "link": "https://www.instagram.com/reel/DZ23HUkJC6c/", "img": "img/charlene-v3.jpg"}], "social": {"instagram": "charlenetruong", "tiktok": "charlenetruong_"}, "location": "New York", "first": "Charlene"}]</script>
+<script id="metricsData" type="application/json">{"updated": "2026-12-10T19:55:00-08:00", "source": "Read from each public profile via Chrome", "talent": {"alyssa": {"instagram": 256000, "tiktok": 158300, "youtube": 157000}, "brynn": {"instagram": 512000, "tiktok": 18500}, "charlene": {"instagram": 87000, "tiktok": 152000}, "claudia": {"instagram": 207000, "tiktok": 147600, "youtube": 62200}, "cynthia": {"instagram": 62000, "tiktok": 195800, "youtube": 9890}, "francis": {"instagram": 309000, "tiktok": 323700, "youtube": 27900}, "hana": {"instagram": 594000, "tiktok": 1000000, "youtube": 83300}, "sally": {"instagram": 417000, "tiktok": 769700, "youtube": 274000}, "tiffany": {"instagram": 445000, "tiktok": 184900, "youtube": 1730000}, "weronika": {"instagram": 214000, "tiktok": 8860, "youtube": 123000}}, "notes": {"hana": "TikTok is the joint @davidandhana account with her partner David.", "brynn": "TikTok count from her media kit."}}</script>
+<script>
+{
+const RATES = false;
+const FEATURED = ['hana', 'sally', 'tiffany', 'claudia', 'brynn', 'weronika', 'francis', 'alyssa', 'charlene', 'cynthia'];
+const rank = t => { const i = FEATURED.indexOf(t.key); return i < 0 ? FEATURED.length : i; };
+const T = JSON.parse(document.getElementById('talentData').textContent).sort((a,b)=>rank(a)-rank(b) || a.name.localeCompare(b.name));
+let M = JSON.parse(document.getElementById('metricsData').textContent);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//.test(u) ? u : '#';
+const ICON = {
+  instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>',
+  tiktok:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.3 2.2 1.7 3.8 3.9 4v3.1c-1.4.1-2.7-.3-3.9-1.1v6.1A6 6 0 1 1 11.3 9v3.2a2.8 2.8 0 1 0 2.1 2.7V3h3.2z"/></svg>',
+  youtube:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg>'
+};
+const PLAT = {instagram:'Instagram',tiktok:'TikTok',youtube:'YouTube'};
+const url = (p,h) => p==='instagram' ? `https://www.instagram.com/${h}/` : p==='tiktok' ? `https://www.tiktok.com/@${h}` : `https://www.youtube.com/${h}`;
+const at = (p,h) => p==='youtube' ? h : '@'+h;
+const fmt = n => { if (n==null) return '—'; if (n>=1e6) return (+(n/1e6).toFixed(n>=1e7?1:2))+'M'; if (n>=1e3) return (+(n/1e3).toFixed(n>=1e5?0:1))+'K'; return String(n); };
+const counts = k => (M.talent && M.talent[k]) || {};
+const reach = k => Object.values(counts(k)).reduce((a,b)=>a+(+b||0),0);
+
+function card(r){
+  return `<a class="card" href="${esc(safeUrl(r.link))}" target="_blank" rel="noopener"><div class="im"><img loading="lazy" src="${esc(r.img)}" alt="${esc(r.label)}"><span class="go">View ↗</span></div><div class="bar"></div><b>${esc(r.label)}</b></a>`;
+}
+function reelBlock(title, items, k){
+  return `<div class="reel"><div class="rhead"><h3>${esc(title)}</h3><small>Tap any tile to open it</small></div><div class="rtrack">${items.map(card).join('')}</div></div>`;
+}
+function talentHTML(t, i){
+  const plats = ['instagram','tiktok','youtube'].filter(p => p in t.social);
+  const c = counts(t.key);
+  const handles = plats.map(p => t.social[p]
+    ? `<a class="h" href="${esc(url(p,t.social[p]))}" target="_blank" rel="noopener">${ICON[p]}<span>${esc(at(p,t.social[p]))}</span></a>`
+    : `<span class="h off">${ICON[p]}<span>${PLAT[p]}</span></span>`).join('');
+  const cells = plats.map(p => {
+    const inner = `<span class="num" data-n="${c[p]??''}" data-k="${esc(t.key)}" data-p="${p}">${fmt(c[p])}</span><span class="lab">${ICON[p]}${p==='youtube'?'Subscribers':'Followers'}</span>`;
+    return t.social[p] ? `<a class="c" href="${esc(url(p,t.social[p]))}" target="_blank" rel="noopener" aria-label="${PLAT[p]} profile">${inner}</a>` : `<div class="c">${inner}</div>`;
+  }).join('');
+  const aud = t.audience.length ? `<div class="aud">${t.audience.map(a => { const m = a.match(/^(\S+)\s+(.*)$/); return `<div><b>${esc(m?m[1]:a)}</b> ${esc(m?m[2].toLowerCase():'')}</div>`; }).join('')}</div>` : '';
+  const notes = (M.notes && M.notes[t.key]) ? `<div class="note">${esc(M.notes[t.key])}</div>` : '';
+  const bio = `<details class="acc"><summary>About ${esc(t.first)} <i aria-hidden="true">+</i></summary><div class="bio">${t.bio.map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`;
+  let rates = '';
+  if (RATES) {
+    rates = t.rates && t.rates.length
+      ? `<details class="acc"><summary>Standard rates <i aria-hidden="true">+</i></summary><table class="rt"><tbody>${t.rates.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</tbody></table>${t.terms.length?`<ul class="terms">${t.terms.map(x=>`<li>${esc(x)}</li>`).join('')}${t.rates_note?`<li>${esc(t.rates_note)}</li>`:''}</ul>`:''}</details>`
+      : `<details class="acc"><summary>Rates <i aria-hidden="true">+</i></summary><div class="bio"><p>${t.rates_text ? esc(t.rates_text) : esc(t.first) + "'s partnerships are scoped per project — recipe development, paid content, experiential moments and product collaborations. Reach out and we'll share rates for your brief."}</p></div></details>`;
+  }
+  const subj = encodeURIComponent(`Partnership inquiry: ${t.name}`);
+  const video = t.video ? `<a class="video" href="${esc(safeUrl(t.video.link))}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(t.video.img)}" alt=""><span><em>▶</em>${esc(t.video.label)}</span></a>` : '';
+  const cd = t.creative_direction ? `<div class="cd"><div class="l"><h3>Creative direction</h3><p>${esc(t.creative_direction.intro)}</p><p style="opacity:.85;font-size:14px">Every campaign is built around your brand's vision. Ask us for ${esc(t.first)}'s portfolio and production rates.</p></div><div class="r">${t.creative_direction.steps.map(s=>`<div><b>${esc(s[0])}</b><small>${esc(s[1])}</small><p>${esc(s[2])}</p></div>`).join('')}</div></div>` : '';
+  return `<section class="talent${i%2?' flip':''}" id="${esc(t.key)}" aria-labelledby="n-${esc(t.key)}">
+    <div class="tgrid">
+      <div class="collage"><div class="main"><img ${i>1?'loading="lazy"':''} src="${esc(t.hero)}" alt="${esc(t.name)}"></div>${t.extras.map(e=>`<div class="sm"><img loading="lazy" src="${esc(e)}" alt=""></div>`).join('')}</div>
+      <div>
+        <div class="loc">${[t.location, ...(t.tags || t.reel.slice(0,3).map(r=>r.label))].filter(Boolean).map(esc).join(' · ')}</div>
+        <h2 class="tname" id="n-${esc(t.key)}">${esc(t.name)}</h2>
+        <div class="handles">${handles}</div>
+        <div class="mt" style="--n:${plats.length}"><div class="c"><span class="num" data-total="${esc(t.key)}">${fmt(reach(t.key))}+</span><span class="lab">Total reach</span></div>${cells}</div>
+        ${aud}${notes}
+        ${bio}${rates}
+        <div class="cta"><a class="pill solid" href="mailto:jess@miraemgmt.com?subject=${subj}" target="_blank" rel="noopener">Partner with ${esc(t.first)} →</a></div>
+      </div>
+    </div>
+    ${video}
+    ${t.reel.length ? reelBlock(t.reel_title || 'Content verticals', t.reel) : ''}
+    ${t.reel2 ? reelBlock(t.reel2_title, t.reel2) : ''}
+    ${cd}
+  </section>`;
+}
+
+const list = document.getElementById('talentList');
+const strip = document.getElementById('strip');
+function render(){
+  list.innerHTML = T.map(talentHTML).join('');
+  strip.innerHTML = T.map(t=>`<a class="chip" href="#${esc(t.key)}"><div class="ph"><img loading="lazy" src="${esc(t.hero)}" alt=""></div><b>${esc(t.name)}</b><span>${fmt(reach(t.key))} followers</span></a>`).join('');
+  const d = M.updated ? new Date(M.updated) : null;
+  const when = d && !isNaN(d) ? d.toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/Los_Angeles'})+' PT' : '';
+  document.getElementById('sUpdated').textContent = when ? `Follower counts pulled live from each channel · last refresh ${when}` : 'Follower counts pulled live from each channel';
+  document.getElementById('fUpdated').textContent = when ? `Follower counts as of ${when}` : '';
+  const sel = document.getElementById('shTalent');
+  sel.innerHTML = '<option value="">Choose…</option>' + T.map(t=>`<option value="${esc(t.key)}">${esc(t.name)}</option>`).join('');
+  countUp();
+}
+
+function countUp(){
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; io.unobserve(e.target);
+    const el = e.target, k = el.dataset.total, n = k ? reach(k) : +el.dataset.n, suf = k ? '+' : '';
+    if (!n) return; const t0 = performance.now();
+    const step = now => { const p = Math.min(1,(now-t0)/1100), v = n*(1-Math.pow(1-p,3)); el.textContent = fmt(Math.round(v))+suf; if (p<1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), {threshold:.6});
+  document.querySelectorAll('.mt .num').forEach(el => io.observe(el));
+}
+
+const base = () => location.href.split('#')[0];
+async function copy(text, statusEl, ok){
+  try { await navigator.clipboard.writeText(text); statusEl.textContent = ok; }
+  catch(e){ const b = document.getElementById('copyBox'); b.style.display='block'; b.value = text; b.focus(); b.select(); statusEl.textContent = 'Copy the text above'; }
+  statusEl.classList.add('on'); clearTimeout(statusEl._t); statusEl._t = setTimeout(()=>statusEl.classList.remove('on'), 2600);
+}
+document.getElementById('copyEmail').addEventListener('click', () => copy('jess@miraemgmt.com', document.getElementById('emailCopied'), 'Email copied'));
+
+document.querySelectorAll('.arr').forEach(b => b.addEventListener('click', () => strip.scrollBy({left: +b.dataset.dir * strip.clientWidth * .8, behavior:'smooth'})));
+strip.addEventListener('keydown', e => { if (e.key==='ArrowRight'||e.key==='ArrowLeft'){ e.preventDefault(); strip.scrollBy({left:(e.key==='ArrowRight'?1:-1)*220, behavior:'smooth'}); }});
+
+const dlg = document.getElementById('shareDlg'), shStatus = document.getElementById('shStatus');
+const openDlg = () => { dlg.classList.add('on'); document.getElementById('copyBox').style.display='none'; dlg.querySelector('.opt').focus(); };
+const closeDlg = () => { dlg.classList.remove('on'); document.getElementById('shareBtn')?.focus(); };
+document.getElementById('shareBtn')?.addEventListener('click', openDlg);
+document.getElementById('shClose').addEventListener('click', closeDlg);
+dlg.addEventListener('click', e => { if (e.target===dlg) closeDlg(); });
+document.addEventListener('keydown', e => { if (e.key==='Escape' && dlg.classList.contains('on')) closeDlg(); });
+dlg.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', () => {
+  if (b.dataset.act==='link') copy(base(), shStatus, 'Page link copied');
+  else copy(`Hi there,\n\nSharing Mirae Management's current talent roster — bios, live follower counts and content highlights for every creator are here:\n${base()}\n\nHappy to put together a tailored shortlist or package for your next campaign.\n\nJess Yoo-Khaleghian\nFounder & CEO, Mirae Management\njess@miraemgmt.com`, shStatus, 'Email intro copied');
+}));
+document.getElementById('shTalent').addEventListener('change', e => { if (e.target.value) copy(base()+'#'+e.target.value, shStatus, 'Creator link copied'); });
+
+// marquee drift along the curve
+const tp = document.getElementById('tp');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches){ let o = 0; const tick = () => { o = (o - .6) % 1440; tp.setAttribute('startOffset', o); requestAnimationFrame(tick); }; requestAnimationFrame(tick); }
+
+render();
+if (location.hash){ const el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(()=>el.scrollIntoView(), 60); }
+
+// pick up the newest follower counts published alongside the page
+fetch('metrics.json?t=' + Date.now(), {cache:'no-store'}).then(r => r.ok ? r.json() : null).then(j => {
+  if (j && j.talent && (!M.updated || new Date(j.updated) >= new Date(M.updated))) { M = j; render(); if (location.hash){ const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); } }
+}).catch(()=>{});
+}
+</script>
+<script>
+{
+const embedded = window.self !== window.top;
+if (embedded) {
+  document.documentElement.classList.add('embed');
+  const post = m => { try { parent.postMessage(m, '*'); } catch (e) {} };
+  const sendHeight = () => post({ miraeRosterHeight: Math.ceil(document.documentElement.scrollHeight) });
+  new ResizeObserver(sendHeight).observe(document.body);
+  window.addEventListener('load', sendHeight);
+  sendHeight();
+  const jump = id => { const el = document.getElementById(id); if (el) post({ miraeRosterScrollTo: Math.round(el.getBoundingClientRect().top + window.scrollY) }); };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const id = a.getAttribute('href').slice(1); if (!id) return;
+    e.preventDefault(); jump(id === 'top' ? 'top' : id);
+  });
+  if (location.hash) setTimeout(() => jump(location.hash.slice(1)), 900);
+}
+}
+</script>
+</body>
+</html>
